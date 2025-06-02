@@ -19,7 +19,7 @@ This page explains how to run the TidaLuna Installer on Windows.
    Right-click → "Extract All..." or use a tool like 7-Zip.
 
 4. Inside the extracted folder, you'll find the binary:
-   `installer-windows.exe`
+   `luna-installer.exe`
 
 5. Run the installer by double-clicking it.
 

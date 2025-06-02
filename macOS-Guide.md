@@ -19,8 +19,6 @@ This page explains how to run the TidaLuna Installer on macOS.
 > 🛠 Not sure which one you need?
 > If you’re on a newer Mac (M1 or later), start with the `arm64` version. If that doesn’t work, try `x64`.
 
----
-
 ## 📦 Extract & Prepare
 
 1. **Extract the `.tar.xz` file**. You can do this in the Terminal:
