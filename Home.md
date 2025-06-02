@@ -13,11 +13,11 @@ Download the latest release for your platform:
 
 ## 📖 Quick Start
 
-[**Getting Started**](./Quick-Start) — Shortly explains how to use the Installer.
+[**Getting Started**](./Quickstart) — Shortly explains how to use the Installer.
 Refer to the section below on how to run it on your specific operating system.
 
 ## 🖥️ Platform-Specific Guides
 
-* 🪟 [**Using on Windows**](./windows-guide)
-* 🍎 [**Using on macOS**](./macos-guide)
-* 🐧 [**Using on Linux**](./linux-guide)
+* 🪟 [**Using on Windows**](./Windows-Guide)
+* 🍎 [**Using on macOS**](./macOS-Guide)
+* 🐧 [**Using on Linux**](./Linux-Guide)
