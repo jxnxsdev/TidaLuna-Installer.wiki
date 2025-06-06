@@ -44,6 +44,14 @@ This page explains how to run the TidaLuna Installer on macOS.
 > zsh: killed luna-installer
 > ```
 
+## Allow the installer to edit Tidals files
+
+1. Open the Settings app of your Mac
+2. Navigate to Privacy and Security -> App Management
+3. Check "Terminal" to allow it to update / delete other applications
+
+   ![mac_perms](./images/mac_perms.png)
+
 ## 🚀 Run the Installer
 
 Now launch it:
