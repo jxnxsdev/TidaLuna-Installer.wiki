@@ -53,6 +53,7 @@ If it doesn't open automatically, copy and paste the URL into your browser manua
 If the binary doesn't run:
 
 - Make sure it's marked as executable with `chmod +x luna-installer`
+- Try running it as root using `sudo ./luna-installer`
 - Ensure you have the necessary permissions (try running with `./luna-installer` instead of double-clicking)
 - Check if your system blocks unsigned binaries (some distributions may require additional permissions)
 
